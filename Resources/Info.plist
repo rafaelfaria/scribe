@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>Scribe</string>
+    <key>CFBundleDisplayName</key>
+    <string>Scribe</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.rafaelcardoso.scribe</string>
+    <key>CFBundleExecutable</key>
+    <string>Scribe</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>26.0</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>© 2026 Rafael Cardoso</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.productivity</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Scribe listens to your microphone to turn speech into text.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Scribe transcribes your speech on this Mac.</string>
+</dict>
+</plist>
